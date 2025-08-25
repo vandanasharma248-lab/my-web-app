@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --exec ts-node --esm index.ts",
+    "start": "node index.js"
+  }
+}
